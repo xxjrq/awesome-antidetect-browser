@@ -40,6 +40,7 @@
 | [Octo Browser](https://octobrowser.net/) | 试用 | 以官网为准 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐ |
 | [Kameleo](https://kameleo.io/) | 试用 | 以官网为准 | ✅ | ✅ | Windows/macOS/Android | ⭐⭐⭐ |
 | [Undetectable](https://undetectable.io/) | 有限 | 以官网为准 | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [Driftstack](https://driftstack.io/zh/) | 7 天试用 | $59+/月 | ✅ | ✅ | Windows/macOS（云端 iPhone Safari / WebKit） | ⭐⭐⭐⭐ |
 | [Camoufox](https://camoufox.com/) | 开源 | 免费 | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
 
 ### 🥇 EasyBR — 优先推荐

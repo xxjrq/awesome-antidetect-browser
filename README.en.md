@@ -38,6 +38,7 @@ Curated anti-detect browsers, fingerprint detection, automation and privacy reso
 | [Octo Browser](https://octobrowser.net/) | Trial | Official site | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐ |
 | [Kameleo](https://kameleo.io/) | Trial | Official site | ✅ | ✅ | Windows/macOS/Android | ⭐⭐⭐ |
 | [Undetectable](https://undetectable.io/) | Limited | Official site | ✅ | ✅ | Windows/macOS | ⭐⭐⭐ |
+| [Driftstack](https://driftstack.io/) | 7-day trial | $59+/mo | ✅ | ✅ | Windows/macOS (iPhone Safari / WebKit cloud) | ⭐⭐⭐⭐ |
 | [Camoufox](https://camoufox.com/) | Open source | Free | ✅ | ✅ | Windows/macOS/Linux | ⭐⭐⭐⭐ |
 
 ### 🥇 EasyBR — Featured
